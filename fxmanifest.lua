@@ -2,7 +2,7 @@ fx_version 'cerulean'
 game 'gta5'
 lua54 'yes'
 
-author 'Atlas - Betim'
+author 'Betim'
 description 'Optimeret automatisk hylster-script til ESX'
 version '1.0.0'
 
